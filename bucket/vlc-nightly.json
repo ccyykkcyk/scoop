@@ -5,7 +5,7 @@
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://artifacts.videolan.org/vlc/win64-llvm-meson/20261224-0426/vlc-4.0.0-dev-win64-22cd4ae1.7z",
+            "url": "https://artifacts.videolan.org/vlc/nightly-win64-llvm-meson/20261224-0426/vlc-4.0.0-dev-win64-22cd4ae1.7z",
             "hash": "sha512:8916189c5c96430329d8f1929dcdb6b1e019acc995ef5a84200bbc0dbaa82918ea87f547f9aeba64327de1b4400ff863f5b2397dc1b519bc448ddd034f4861c0"
         },
         "arm64": {
@@ -51,7 +51,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://artifacts.videolan.org/vlc/win64-llvm-meson/$matchWin64bitver$matchWin64bitfile",
+                "url": "https://artifacts.videolan.org/vlc/nightly-win64-llvm-meson/$matchWin64bitver$matchWin64bitfile",
                 "hash": {
                     "url": "https://artifacts.videolan.org/vlc/nightly-win64-llvm-meson/$matchWin64bitverSHA512SUM"
                 }
