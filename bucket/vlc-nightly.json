@@ -7,7 +7,7 @@
         "64bit": {
             "url": "https://artifacts.videolan.org/vlc/nightly-win64-llvm-meson/20261225-0436/vlc-4.0.0-dev-win64-0c9a92be.7z",
             "hash": "sha512:34926ed00f672ea27b4d97d5471fc5505e7abb43037c32362bc916b10c5a269c59931d8b95a1d1796b9e9086996af96d3a1bc309a7ec3d893ace21d659081806",
-            "extract_dir": "vlc-4.0.0-dev"
+            "extract_dir": "vlc-win64"
         },
         "arm64": {
             "url": "https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/20261225-0438/vlc-4.0.0-dev-winarm64-0c9a92be.7z",
@@ -63,7 +63,6 @@
                     "url": "https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/$matchWinarm64verSHA512SUM"
                 }
             }
-        },
-        "extract_dir": "$matchFolderversion"
+        }
     }
 }
