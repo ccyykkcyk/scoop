@@ -1,17 +1,17 @@
 {
-    "version": "20261224",
+    "version": "20261225",
     "description": "A free and open source multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.",
     "homepage": "https://www.videolan.org/",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://artifacts.videolan.org/vlc/nightly-win64-llvm-meson/20261224-0426/vlc-4.0.0-dev-win64-22cd4ae1.7z",
-            "hash": "sha512:8916189c5c96430329d8f1929dcdb6b1e019acc995ef5a84200bbc0dbaa82918ea87f547f9aeba64327de1b4400ff863f5b2397dc1b519bc448ddd034f4861c0",
-            "extract_dir": "vlc-win64"
+            "url": "https://artifacts.videolan.org/vlc/nightly-win64-llvm-meson/20261225-0436/vlc-4.0.0-dev-win64-0c9a92be.7z",
+            "hash": "sha512:34926ed00f672ea27b4d97d5471fc5505e7abb43037c32362bc916b10c5a269c59931d8b95a1d1796b9e9086996af96d3a1bc309a7ec3d893ace21d659081806",
+            "extract_dir": "vlc-4.0.0-dev"
         },
         "arm64": {
-            "url": "https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/20261224-0435/vlc-4.0.0-dev-winarm64-22cd4ae1.7z",
-            "hash": "sha512:a784616bf0a1455b0c855e340caaaa97521e11738295215005530d7f9b230bde4618a8269259aec3defc6e91788d44f5f72869149b9b6acd1894e281423bf8d7",
+            "url": "https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/20261225-0438/vlc-4.0.0-dev-winarm64-0c9a92be.7z",
+            "hash": "sha512:423901853c76126b5e0047c999038e1494b6b9e88ac186c5748527293e819734bfab8dde8146e36ad37c03d3766e664075b588c79e28c91fbf0ffed0b3593bb0",
             "extract_dir": "vlc-4.0.0-dev"
         }
     },
